@@ -1,12 +1,12 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PAEI · Опросник</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#233440;font:17px/1.45 Arial,sans-serif}main,header,.wrap{width:min(92%,830px);margin:auto}header,nav,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:20px 0;color:#556571;font-size:14px}header b{font-size:25px;letter-spacing:3px;color:#233440;border-right:2px solid #c23537;padding-right:16px}section{background:#c93d40;color:white;padding:16px 0}h1{font-size:clamp(21px,3vw,28px);font-weight:500;line-height:1.25;margin:4px 0}section b{font-size:23px}main{padding:16px 0}button{font:inherit;cursor:pointer;color:white;background:#b50912;border:0;border-radius:28px;padding:11px 28px}button:disabled{opacity:.42;cursor:default}button.alt,.row button{color:#354659;background:#edf1f4}.row{border:1px solid #86939c;border-radius:10px;min-height:78px;margin:10px 0;padding:12px;background:white;font-size:19px}.row span{flex:1}.row button{padding:0;width:36px;height:38px;font-size:21px}.grip{cursor:grab;touch-action:none;letter-spacing:-3px;padding:10px;color:#8b969d;font-size:22px}.active{background:#fff1ee;border-color:#bf1c20}small{color:#ab1a23;font-style:italic}nav{margin:24px 0;flex-wrap:wrap}aside{background:#f2f5f7;border-left:3px solid #728698;padding:14px;margin:16px 0;font-size:15px}progress{width:100%;height:6px;accent-color:#ac111b}h2{font-size:22px}strong{color:#ab161e}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:10px;text-align:left;border-bottom:1px solid #ccd6dc;vertical-align:top}th{background:#eff3f5}tr{break-inside:avoid}.scroll{overflow:auto}.bar{margin:15px 0}.bar div{flex:1;background:#eef1f4}.bar i{display:block;height:12px;background:#c93d40}.bar span{width:48%}summary{cursor:pointer} @media(max-width:580px){.row{font-size:16px;padding:6px;gap:5px}.grip{padding:8px 6px}.row button{width:30px}header{padding:12px 0}button{padding:10px 16px}table{min-width:660px}}
-@media print{nav,button,progress{display:none}section{background:white;color:black}main,header,.wrap{width:100%}.scroll{overflow:visible}table{font-size:10pt;min-width:0}td,th{padding:6px}h2{break-after:avoid}.bar i{print-color-adjust:exact} .sheet{break-before:page}}
-</style><style>.identity{margin:22px 0;text-align:left}.identity label{display:block;font-size:16px;font-weight:650;margin:16px 0 6px}.identity input{width:100%;max-width:100%;display:block;box-sizing:border-box;border:1px solid #92a2b6;background:white;color:#18283b;border-radius:9px;padding:12px;font:normal 16px/1.4 system-ui}.identity input:focus{outline:2px solid #315e8d}.identity p{font:normal 15px/1.45 system-ui;color:#465771;margin:6px 0 12px}#participant{white-space:pre-line;overflow-wrap:anywhere;font:normal 16px/1.5 system-ui;color:#18283b;margin:12px 0}</style><header><b>PAEI</b>Опросник</header><section><div class="wrap" id="head"></div></section><main id="app"></main>
+*{box-sizing:border-box}body{margin:0;color:#233440;font:17px/1.45 Arial,sans-serif}main,header,.wrap{width:min(92%,830px);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:20px 0;color:#556571;font-size:14px}header b{font-size:25px;letter-spacing:3px;color:#233440;border-right:2px solid #c23537;padding-right:16px}section{background:#c93d40;color:white;padding:16px 0}h1{font-size:clamp(21px,3vw,28px);font-weight:500;line-height:1.25;margin:4px 0}section b{font-size:23px}main{padding:16px 0}button{font:inherit;cursor:pointer;color:white;background:#b50912;border:0;border-radius:28px;padding:11px 28px}button:disabled{opacity:.42;cursor:default}button.alt,.row button{color:#354659;background:#edf1f4}.row{border:1px solid #86939c;border-radius:10px;min-height:78px;margin:10px 0;padding:12px;background:white;font-size:19px}.row span{flex:1}.row button{padding:0;width:36px;height:38px;font-size:21px}.grip{cursor:grab;touch-action:none;letter-spacing:-3px;padding:10px;color:#8b969d;font-size:22px}.active{background:#fff1ee;border-color:#bf1c20}small{color:#ab1a23;font-style:italic}nav{margin:24px 0;flex-wrap:wrap}aside{background:#f2f5f7;border-left:3px solid #728698;padding:14px;margin:16px 0;font-size:15px}progress{width:100%;height:6px;accent-color:#ac111b}summary{cursor:pointer} @media(max-width:580px){.row{font-size:16px;padding:6px;gap:5px}.grip{padding:8px 6px}.row button{width:30px}header{padding:12px 0}button{padding:10px 16px}}
+@media print{nav,button,progress{display:none}section{background:white;color:black}main,header,.wrap{width:100%}}
+</style><style>.identity{margin:22px 0;text-align:left}.identity label{display:block;font-size:16px;font-weight:650;margin:16px 0 6px}.identity input{width:100%;max-width:100%;display:block;box-sizing:border-box;border:1px solid #92a2b6;background:white;color:#18283b;border-radius:9px;padding:12px;font:normal 16px/1.4 system-ui}.identity input:focus{outline:2px solid #315e8d}.identity p{font:normal 15px/1.45 system-ui;color:#465771;margin:6px 0 12px}</style><header><b>PAEI</b>Опросник</header><section><div class="wrap" id="head"></div></section><main id="app"></main>
 <script>
 const SHEET_URL='https://script.google.com/macros/s/AKfycbwryjIzZNuQ7SqaSeBP_aNmnKEs0TXF3LocpMPKStmQwraG156igKa4X2wrwr7r-8Aa/exec'
 const KEY_VERSION='paei-key-v1'
-let person,startedAt,sub={}
+let person,startedAt,body
 function identify(){
  const fields=[document.getElementById('fullName'),document.getElementById('position')];
  for(const field of fields){field.value=field.value.trim();if(!field.reportValidity())return false}
@@ -15,12 +15,7 @@ function identify(){
  return true;
 }
 
-const data=[["IPAE", "Больше всего меня мотивирует", "гармония", "результат", "порядок и контроль", "изменения"], ["EIPA", "Я счастлив(-а), когда", "у меня есть свобода творить", "люди достигли консенсуса", "работа выполнена", "всё под контролем"], ["AEPI", "Для разрешения конфликтной ситуации я не готов пожертвовать", "качеством", "своим мнением", "результатом", "отношениями"], ["PAIE", "При принятии решений я полагаюсь на", "здравый смысл", "логику", "чувства", "интуицию"], ["PIAE", "Я предпочитаю", "\"да\" или \"нет\", никаких \"если\"", "найти вариант, который бы всех устроил", "хорошо понять каждый из вариантов", "придумать свой вариант"], ["IPEA", "Я предпочитаю", "вовлекать других", "достигать", "придумывать", "систематизировать"], ["EAIP", "Для меня самое важное - это", "свобода", "порядок", "консенсус", "результат"], ["IEPA", "Я предпочитаю", "поддерживать людей эмоционально", "придумывать", "действовать", "глубоко изучать предмет"], ["IEAP", "Проранжируйте ваши предпочтения:", "влиять", "творить", "анализировать", "делать"], ["AEIP", "В любом деле для меня самое важное", "выполнить всё качественно", "постоянно что-то менять", "выполнить его без \"кровопролитий\" и конфликтов", "довести его до конца"], ["EAPI", "Мне близки слоганы", "Изменим всё к лучшему", "Семь раз отмерь - один отрежь", "Меньше слов - больше дела", "Короля играет свита"], ["IAPE", "Меня не воодушевляют цели, которые", "не основываются на ценностях", "не достаточно четкие", "недостижимы", "не увлекательны"], ["IPEA", "Я предпочитаю получать задания, которые", "требуют командной работы", "короткие и чёткие", "не ограничивают свободу исполнения", "максимально подробны"], ["IPEA", "Чего вы боитесь", "быть отвергнутым другими", "быть проигнорированным", "предательства", "потери контроля над ситуацией"], ["IEAP", "Проранжируйте пословицы в соответствии с вашими предпочтениями", "Что одному трудно, то сообща легко", "Кто не рискует - тот не пьёт шампанского", "Поспешишь - людей насмешишь", "Хочешь сделать хорошо - сделай сам"], ["IEPA", "На протяжении моей карьеры я полагался на свою способность", "строить прочные отношения", "рисковать и думать нестандартно", "достигать сверхрезультатов", "держать всё под контролем и придерживаться правил и процедур"], ["EPIA", "Я бы предпочёл получать вознаграждение", "пусть нестабильное, но с возможностью получения сверхдохода", "в прямой зависимости от достигнутых результатов", "справедливое по отношению к команде", "максимально предсказуемое"], ["IAPE", "Я могу быть недоволен собой, потому что", "меня недостаточно любят окружающие", "потерял контроль над ситуацией", "сделал не всё, что должен был", "не всё происходит в соответствии с моими желаниями"], ["IEPA", "Мне нравятся совещания", "проходящие в атмосфере уважения друг к другу", "где я могу поделиться своими идеями", "короткие и по существу", "в соответствии с повесткой"], ["IAEP", "Я считаю себя", "способным находить общий язык с другими", "аккуратным и внимательным к деталям", "рисковым", "трудолюбивым"]], roles=[...'PAEI'],names=['Производство результатов','Администрирование','Предпринимательство','Интеграция'],app=document.querySelector('#app'),head=document.querySelector('#head')
-function score(orders){
-let s={P:0,A:0,E:0,I:0}
-orders.forEach((order,i)=>order.forEach((o,j)=>s[data[i][0][o]]+=(4-j)/2))
-return s}
-function code(s){return roles.map(r=>s[r]>=26?r:r.toLowerCase()).join('')}
+const data=[["", "Больше всего меня мотивирует", "гармония", "результат", "порядок и контроль", "изменения"], ["", "Я счастлив(-а), когда", "у меня есть свобода творить", "люди достигли консенсуса", "работа выполнена", "всё под контролем"], ["", "Для разрешения конфликтной ситуации я не готов пожертвовать", "качеством", "своим мнением", "результатом", "отношениями"], ["", "При принятии решений я полагаюсь на", "здравый смысл", "логику", "чувства", "интуицию"], ["", "Я предпочитаю", "\"да\" или \"нет\", никаких \"если\"", "найти вариант, который бы всех устроил", "хорошо понять каждый из вариантов", "придумать свой вариант"], ["", "Я предпочитаю", "вовлекать других", "достигать", "придумывать", "систематизировать"], ["", "Для меня самое важное - это", "свобода", "порядок", "консенсус", "результат"], ["", "Я предпочитаю", "поддерживать людей эмоционально", "придумывать", "действовать", "глубоко изучать предмет"], ["", "Проранжируйте ваши предпочтения:", "влиять", "творить", "анализировать", "делать"], ["", "В любом деле для меня самое важное", "выполнить всё качественно", "постоянно что-то менять", "выполнить его без \"кровопролитий\" и конфликтов", "довести его до конца"], ["", "Мне близки слоганы", "Изменим всё к лучшему", "Семь раз отмерь - один отрежь", "Меньше слов - больше дела", "Короля играет свита"], ["", "Меня не воодушевляют цели, которые", "не основываются на ценностях", "не достаточно четкие", "недостижимы", "не увлекательны"], ["", "Я предпочитаю получать задания, которые", "требуют командной работы", "короткие и чёткие", "не ограничивают свободу исполнения", "максимально подробны"], ["", "Чего вы боитесь", "быть отвергнутым другими", "быть проигнорированным", "предательства", "потери контроля над ситуацией"], ["", "Проранжируйте пословицы в соответствии с вашими предпочтениями", "Что одному трудно, то сообща легко", "Кто не рискует - тот не пьёт шампанского", "Поспешишь - людей насмешишь", "Хочешь сделать хорошо - сделай сам"], ["", "На протяжении моей карьеры я полагался на свою способность", "строить прочные отношения", "рисковать и думать нестандартно", "достигать сверхрезультатов", "держать всё под контролем и придерживаться правил и процедур"], ["", "Я бы предпочёл получать вознаграждение", "пусть нестабильное, но с возможностью получения сверхдохода", "в прямой зависимости от достигнутых результатов", "справедливое по отношению к команде", "максимально предсказуемое"], ["", "Я могу быть недоволен собой, потому что", "меня недостаточно любят окружающие", "потерял контроль над ситуацией", "сделал не всё, что должен был", "не всё происходит в соответствии с моими желаниями"], ["", "Мне нравятся совещания", "проходящие в атмосфере уважения друг к другу", "где я могу поделиться своими идеями", "короткие и по существу", "в соответствии с повесткой"], ["", "Я считаю себя", "способным находить общий язык с другими", "аккуратным и внимательным к деталям", "рисковым", "трудолюбивым"]],app=document.querySelector('#app'),head=document.querySelector('#head')
 let n=0,orders=data.map(()=>[0,1,2,3]),timer
 const help=`<p><i>В опроснике 20 вопросов, на каждый - 4 варианта ответов.</i></p><p>Проранжируйте ответы<br><b><i>по степени предпочтения и частоты проявления в вашем поведении –</i></b><br>вверху тот ответ, который в наибольшей степени характеризует ваше поведение, внизу – в наименьшей степени.<br>Вы можете перемещать ответы, перетягивая их на нужные вам места.</p><aside>Перетаскивайте варианты за ⠿ или используйте кнопки ↑ и ↓. Если порядок уже подходит, нажмите «Далее».</aside><p>Отвечая на вопросы, не торопитесь, но в то же время не задумывайтесь глубоко. Как правило, первая реакция самая правильная.<br><b><i>Помните, что нет правильных и не правильных ответов.</i></b><br>Это вопрос ваших предпочтений в поведении.</p>`
 head.innerHTML='<h1>Как проходить опросник</h1>'
@@ -29,7 +24,7 @@ function show(){
 clearInterval(timer)
 if(n===20)return result()
 head.innerHTML=`<b>${n+1} из 20</b><h1>${data[n][1]}</h1>`
-app.innerHTML=`<progress max="20" value="${n+1}"></progress><div><small>Соответствует в большей степени</small></div><div id="list"></div><small>Соответствует в меньшей степени</small><nav><button class="alt" onclick="n--;show()" ${n?'':'disabled'}>Назад</button><span id="time"></span><button id="next" ${n===19?'title="Отправить организатору ФИО, должность и ответы и показать результат"':''} disabled onclick="n++;show()">${n===19?'Завершить':'Далее'}</button></nav><details><summary>Как проходить опросник</summary>${help}</details>`
+app.innerHTML=`<progress max="20" value="${n+1}"></progress><div><small>Соответствует в большей степени</small></div><div id="list"></div><small>Соответствует в меньшей степени</small><nav><button class="alt" onclick="n--;show()" ${n?'':'disabled'}>Назад</button><span id="time"></span><button id="next" ${n===19?'title="Отправить организатору ФИО, должность и ответы"':''} disabled onclick="n++;show()">${n===19?'Завершить':'Далее'}</button></nav><details><summary>Как проходить опросник</summary>${help}</details>`
 rows();scrollTo(0,0)
 let t=4
 function tick(){document.querySelector('#time').textContent=t?t+' сек.':'';if(!t){clearInterval(timer);document.querySelector('#next').disabled=false}t--}
@@ -49,51 +44,41 @@ row.onpointerup=()=>move(i,[...list.children].indexOf(row));row.onpointercancel=
 })
 }
 function uid(){try{return crypto.randomUUID()}catch(e){return Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10)}}
-function payload(s){return{id:sub.id,keyVersion:KEY_VERSION,startedAt,sentAt:new Date().toISOString(),durationSec:startedAt?Math.round((Date.now()-new Date(startedAt))/1000):null,name:person.name,email:'',dept:person.dept,scores:s,code:code(s),
-answers:orders.map((a,i)=>({q:i+1,question:data[i][1],positions:a.map(o=>o+1),texts:a.map(o=>data[i][o+2]),roles:a.map(o=>data[i][0][o]).join('')})),userAgent:navigator.userAgent,page:location.href}}
-async function transmit(scores){
- const request={method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload(scores))}
- try{
-  const response=await fetch(SHEET_URL,request)
-  return await response.json()
- }catch{
-  // Сервер отсекает дубли по ID. При повторе без CORS прочитать подтверждение нельзя.
-  await fetch(SHEET_URL,{...request,mode:'no-cors'})
-  return {ok:false,error:'unconfirmed'}
+function payload(){
+ const sentAt=new Date()
+ return {
+  id:uid(),keyVersion:KEY_VERSION,startedAt,sentAt:sentAt.toISOString(),
+  durationSec:Math.round((sentAt-Date.parse(startedAt))/1000),
+  name:person.name,dept:person.dept,email:'',
+  answers:orders.map((a,i)=>({q:i+1,question:data[i][1],positions:a.map(o=>o+1),texts:a.map(o=>data[i][o+2])})),
+  userAgent:navigator.userAgent,page:location.href
  }
 }
-async function send(s,submission){
+async function transmit(){
+ const request={method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body}
  try{
-  const reply=await transmit(s)
-  if(reply.ok)return
-  submission.error=reply.error==='busy'?'Сервер занят. Повторите отправку через минуту.'
-   :reply.error==='unconfirmed'?'Запрос отправлен, но сервер не подтвердил сохранение.'
-   :'Не удалось сохранить результат.'
+  const response=await fetch(SHEET_URL,{...request,signal:AbortSignal.timeout?.(40000)})
+  if(!response.ok)return false
+  return (await response.json()).ok===true
  }catch{
-  submission.error='Нет связи с сервером. Проверьте подключение к интернету.'
+  // Сервер отсекает дубли по ID. Без CORS подтвердить запись нельзя.
+  await fetch(SHEET_URL,{...request,mode:'no-cors',signal:AbortSignal.timeout?.(40000)})
+  return false
  }
- if(sub===submission&&n===20)showError(s)
 }
-function showError(s){
- const notice=document.createElement('nav')
- notice.setAttribute('role','alert')
- notice.textContent=sub.error
- const retry=document.createElement('button')
- retry.textContent='Повторить отправку'
- retry.onclick=()=>{notice.remove();sub.error='';send(s,sub)}
- notice.append(retry)
- app.querySelector('nav').before(notice)
-}
-function result(){
-const s=score(orders)
-head.innerHTML='<b>20 из 20</b><h1>Ваш профиль · '+code(s)+'</h1>'
-app.innerHTML=`<div id="participant"></div><h2>Распределение 100 баллов</h2>`+roles.map((r,i)=>`<div class="bar"><span><b>${r}</b> · ${names[i]}</span><div><i style="width:${s[r]*2.5}%"></i></div><b>${s[r].toLocaleString('ru')}</b></div>`).join('')+`<p>Заглавной буквой отмечены роли с 26 баллами и выше. Чем выше балл, тем чаще соответствующие варианты оказывались в верхней части списка.</p><aside>Это реконструкция ключа. Результат может отличаться от ALIS. Профиль отражает относительные предпочтения, по нему нельзя судить об уровне навыков или пригодности к должности.</aside><nav><button onclick="print()">Печать / PDF</button><button class="alt" onclick="n--;show()">Назад</button><button class="alt" onclick="if(confirm('Удалить ответы и начать заново?'))location.reload()">Пройти заново</button></nav><details><summary>Порядок ответов по вопросам</summary><ol>`+orders.map((a,i)=>'<li><b>'+data[i][1]+'</b><p>'+a.map(o=>data[i][o+2]).join(' → ')+'</p></li>').join('')+'</ol></details>'
-document.getElementById('participant').textContent='ФИО: '+person.name+'\nДолжность: '+person.dept
-scrollTo(0,0)
-const key=JSON.stringify(orders)
-if(sub.key!==key){
- sub={id:uid(),key}
- send(s,sub)
-}else if(sub.error)showError(s)
+async function result(){
+ scrollTo(0,0)
+ head.innerHTML='<b>20 из 20</b><h1>Отправка ответов</h1>'
+ app.innerHTML='<p role="status">Подождите, пожалуйста…</p>'
+ if(!body)body=JSON.stringify(payload())
+ const saved=await transmit().catch(()=>false)
+ if(saved){
+  head.innerHTML='<h1>Спасибо за участие!</h1>'
+  app.innerHTML='<p role="status">Ответы сохранены. Можно закрыть страницу.</p>'
+  orders=[];person=null;startedAt=null;body=null
+  return
+ }
+ head.innerHTML='<h1>Отправка не подтверждена</h1>'
+ app.innerHTML='<p role="alert">Проверьте соединение и повторите отправку, не закрывая страницу.</p><button onclick="result()">Повторить отправку</button>'
 }
 </script></html>
