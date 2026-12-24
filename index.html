@@ -49,7 +49,7 @@ function payload(){
  return {
   id:uid(),keyVersion:KEY_VERSION,startedAt,sentAt:sentAt.toISOString(),
   durationSec:Math.round((sentAt-Date.parse(startedAt))/1000),
-  name:person.name,dept:person.dept,email:'',
+  name:person.name,dept:person.dept,
   answers:orders.map((a,i)=>({q:i+1,question:data[i][1],positions:a.map(o=>o+1),texts:a.map(o=>data[i][o+2])})),
   userAgent:navigator.userAgent,page:location.href
  }
